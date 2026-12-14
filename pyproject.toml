@@ -34,13 +34,13 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "ruff==0.16.2",
-    "pyright==1.1.411",
+    "ruff==0.17.7",
+    "pyright==1.1.414",
     # Not optional. See the [tool.pyright] note: without these stubs pyright
     # reports 33 phantom errors on ordinary pandas indexing.
-    "pandas-stubs==3.0.5.260730",
+    "pandas-stubs==3.1.2.261202",
     "hypothesis==6.168.0",
 ]
 notebook = [
