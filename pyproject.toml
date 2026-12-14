@@ -44,7 +44,7 @@ dev = [
     "hypothesis==6.168.0",
 ]
 notebook = [
-    "jupyterlab==4.6.3",
+    "jupyterlab==4.6.7",
     "seaborn==0.13.2",
 ]
 
